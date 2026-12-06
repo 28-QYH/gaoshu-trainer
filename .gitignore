@@ -1,0 +1,16 @@
+# build environment
+build/
+
+# local site snapshot duplicate (the app copy lives in app/assets/www)
+site-index.html
+
+# signing secrets
+*.jks
+*.keystore
+
+# local APK copies (distributed via GitHub Releases)
+*.apk
+
+# editor / OS
+.DS_Store
+Thumbs.db
